@@ -1,4 +1,4 @@
-# EdB Prepare Carefully
+# elfragmentador
 
 ## Contributing Translations
 
@@ -28,16 +28,16 @@ multiple versions of the DLL organized into various directories.  Be sure to use
 Only if you _must_ create a build that also supports RimWorld 1.0, you will need to get the DLL from the latest Prepare Carefully release for 1.0, along with the DLL for Harmony _1.2_.  Place these DLLs into the `Resources/Assemblies` directory.
 
 The result of the build will be the following DLL:
-- EdBPrepareCarefully.dll
+- elfragmentador.dll
 
 This DLL must be packaged alongside the contents of the `Resources` directory to create a working mod. The DLL built by the project should be placed inside a `1.1/Assemblies` directory along with the Harmony DLL.  The directory structure should look like this:
 
 ```
-+ EdBPrepareCarefully
++ elfragmentador
   + 1.1
     + Assemblies
       - 0Harmony.dll
-      - EdBPrepareCarefully.dll
+      - elfragmentador.dll
   + About
   + Assemblies
   + Defs
@@ -48,7 +48,7 @@ This DLL must be packaged alongside the contents of the `Resources` directory to
   - LoadFolders.xml
 ```
 
-If Windows is the OS on which you're developing, you don't need to manually create the mod directory.  Instead, you can automatically package up the mod by running the `dist.bat` script.  This will copy all of the mod resources and the DLL into a `dist/EdBPrepareCarefully` directory.  Copy this `EdBPrepareCarefully` directory into your RimWorld `Mods` folder to use the mod in your game.
+If Windows is the OS on which you're developing, you don't need to manually create the mod directory.  Instead, you can automatically package up the mod by running the `dist.bat` script.  This will copy all of the mod resources and the DLL into a `dist/elfragmentador` directory.  Copy this `elfragmentador` directory into your RimWorld `Mods` folder to use the mod in your game.
 
 ## Versioning
 
