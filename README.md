@@ -1,4 +1,4 @@
-# iSegmentation
+# holberton
 
 ## Contributing Translations
 
