@@ -1,4 +1,4 @@
-# AutoHotInterception
+# iSegmentation
 
 ## Contributing Translations
 
