@@ -1,4 +1,4 @@
-﻿using RimWorld;
+using RimWorld;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -23,7 +23,7 @@ namespace EdB.PrepareCarefully {
 
         public override ColorSelectorType ColorSelectorType {
             get {
-                return ColorSelectorType.Skin;
+                return ColorSelectorType.RGB;
             }
         }
 
